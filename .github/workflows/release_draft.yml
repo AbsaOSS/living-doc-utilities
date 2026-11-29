@@ -87,7 +87,7 @@ jobs:
 
       - name: Check tag format
         id: check-version-tag
-        uses: AbsaOSS/version-tag-check@b0c192179d5964006c99dc5765facbc7c69792d0
+        uses: AbsaOSS/version-tag-check@9d1ebdde1af5f2d22f405aa8ef276d31b84362e9
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
@@ -97,7 +97,7 @@ jobs:
       - name: Check previous tag (if provided)
         if: ${{ github.event.inputs.from-tag-name }}
         id: check-version-from-tag
-        uses: AbsaOSS/version-tag-check@b0c192179d5964006c99dc5765facbc7c69792d0
+        uses: AbsaOSS/version-tag-check@9d1ebdde1af5f2d22f405aa8ef276d31b84362e9
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
