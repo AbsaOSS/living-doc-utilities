@@ -1,6 +1,6 @@
 # Runtime dependencies of this repository's own CI tooling (`make schemas`, `make docs`,
 # `make no-vendored-schemas`). These are NOT the package's install-time dependencies - those
 # are declared in pyproject.toml. Test, lint and type tools belong in requirements-dev.txt.
-pydantic==2.14.3
+pydantic==2.14.4
 jsonschema==4.26.0
-PyYAML==6.0.3
+PyYAML==6.0.4
