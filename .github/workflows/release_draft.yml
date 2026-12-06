@@ -87,7 +87,7 @@ jobs:
 
       - name: Check tag format
         id: check-version-tag
-        uses: AbsaOSS/version-tag-check@9d1ebdde1af5f2d22f405aa8ef276d31b84362e9
+        uses: AbsaOSS/version-tag-check@9c2b5e49a5d1677dff9b4b6ce0987cb45d265191
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
@@ -97,7 +97,7 @@ jobs:
       - name: Check previous tag (if provided)
         if: ${{ github.event.inputs.from-tag-name }}
         id: check-version-from-tag
-        uses: AbsaOSS/version-tag-check@9d1ebdde1af5f2d22f405aa8ef276d31b84362e9
+        uses: AbsaOSS/version-tag-check@9c2b5e49a5d1677dff9b4b6ce0987cb45d265191
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
@@ -152,7 +152,7 @@ jobs:
             console.log(`Tag created: ${tag}`);
 
       - name: Create Draft GitHub Release
-        uses: softprops/action-gh-release@8a0cd651e5b2365bd640854a3fa5dfc70e4875f3
+        uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
