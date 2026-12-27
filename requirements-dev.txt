@@ -12,12 +12,12 @@ mypy==2.5.0
 mypy-extensions==1.2.0
 typing_extensions==4.16.0
 pylint==4.1.5
-ruff==0.17.7
+ruff==0.17.8
 black==26.10.1
 deptry==0.25.1
 types-requests==2.33.0.20261030
-types-jsonschema==4.26.0.20261006
-types-PyYAML==6.0.12.20261216
+types-jsonschema==4.26.0.20261223
+types-PyYAML==6.0.12.20261223
 
 # Tests
 pytest==9.2.0
